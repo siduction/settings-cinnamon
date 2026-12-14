@@ -1,3 +1,24 @@
+big-crime-cinnamon-settings (2026.1.0-2.1) UNRELEASED; urgency=medium
+
+  * Non-maintainer upload.
+  * introducing atril as pdf viewer
+  * we use the dark wallpaper
+
+ -- Hendrik Lehmbruch <hendrikL@siduction.org>  Mon, 14 Dec 2026 20:54:57 +0100
+
+big-crime-cinnamon-settings (2026.1.0-2) unstable; urgency=medium
+
+  * fix Maintainer in debian/control
+
+ -- Torsten Wohlfarth <towo@siduction.org>  Sat, 14 Nov 2026 18:25:23 +0100
+
+big-crime-cinnamon-settings (2026.1.0-1) unstable; urgency=medium
+
+  * Packaging for Big Crime
+  * work done by emefelc137
+
+ -- Torsten Wohlfarth <towo@siduction.org>  Sat, 14 Nov 2026 18:11:16 +0100
+
 giants-cinnamon-settings (2023.1.0-2) unstable; urgency=medium
 
   * giants

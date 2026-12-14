@@ -1,10 +1,8 @@
 Source: big-crime-cinnamon-settings
 Section: misc
 Priority: optional
-Maintainer: Alf Gaida <agaida@siduction.org>,
-            c137
-Uploaders: Torsten Wohlfarth <towo@siduction.org>,
-           Ovidiu Angelescu <convbsd@siduction.net>
+Maintainer: c137 <mleven2025@gmail.com>
+Uploaders: Torsten Wohlfarth <towo@siduction.org>
 Build-Depends: debhelper (>= 11)
 Standards-Version: 4.1.4
 Vcs-Browser: https://git.siduction.org/extra/settings-cinnamon
